@@ -25,3 +25,21 @@ button:disabled { cursor:wait; opacity:.6; }
 #zoom-level { min-width:64px; font-variant-numeric:tabular-nums; }
 .inspection .small-note { margin-top:7px; }
 @media(max-width:650px) { .topbar { padding:8px; } .inspection { padding:8px; } button { padding:7px 10px; } .inspection .small-note { display:none; } }
+.back-home {
+    display: block;
+    width: fit-content;
+    margin: 15px auto 0;
+    padding: 12px 24px;
+    border: 1px solid #777;
+    border-radius: 8px;
+    color: #555;
+    background: transparent;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    background: #555;
+    color: white;
+}
