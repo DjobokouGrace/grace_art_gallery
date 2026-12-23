@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visite immersive — Galerie</title>
+<link rel="stylesheet" href="css/visite.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<script type="module" src="js/visite.js"></script>
+</head>
+<body>
+<main id="museum">
+<header class="topbar">
+<a href="index.html">← Retour à la galerie</a>
+<span id="load-status" role="status">Chargement de la salle…</span>
+</header>
+<section class="welcome" id="welcome">
+<div class="welcome-card">
+<h1>Entrez dans la galerie.</h1>
+<p>Explorez les œuvres à votre rythme.</p>
+<ul>
+<li><kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> ou <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / flèches : marcher</li>
+<li>Souris : regarder autour de soi</li>
+<li><kbd>E</kbd> ou clic : examiner une œuvre visée</li>
+<li>Molette et glisser : zoomer et explorer les détails</li>
+<li><kbd>Échap</kbd> : revenir ou libérer la souris</li>
+</ul>
+<button id="enter-button" disabled>Chargement…</button>
+<p class="small-note" id="notice">Visite optimisée pour ordinateur, clavier et souris.</p>
+</div>
+</section>
+<div class="crosshair" id="crosshair" hidden></div>
+<div id="hint" class="hint" hidden></div>
+<section id="inspection" class="inspection" hidden aria-label="Observation de l’œuvre">
+<div class="art-info"><h2 id="art-title"></h2><p id="art-description"></p></div>
+<div class="zoom-controls">
+<button id="zoom-out" aria-label="Dézoomer">−</button>
+<output id="zoom-level">100 %</output>
+<button id="zoom-in" aria-label="Zoomer">+</button>
+<button id="zoom-reset">Vue entière</button>
+<button id="back-room">Retour à la salle</button>
+</div>
+<p class="small-note">Molette : zoom · Glisser : explorer l’image · Échap : retour</p>
+</section>
+</main>
+</body>
+</html>
