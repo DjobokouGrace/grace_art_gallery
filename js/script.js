@@ -5,7 +5,7 @@ const artworks = [
     title: "Échos intérieurs",
     category: "abstrait",
     categoryLabel: "Abstrait",
-    image: "./IMG_gall/give_him.png",
+    image: "./IMG_gall/Tafi.jpeg",
     description: "Une composition autour des formes, des couleurs et du mouvement."
   },
   {
