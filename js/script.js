@@ -5,42 +5,42 @@ const artworks = [
     title: "Échos intérieurs",
     category: "abstrait",
     categoryLabel: "Abstrait",
-    image: "img/my_art_g/give_him.png",
+    image: "IMG_gall/give_him.png",
     description: "Une composition autour des formes, des couleurs et du mouvement."
   },
   {
     title: "Stay with you",
     category: "abstrait",
     categoryLabel: "Abstrait",
-    image: "img/my_art_g/rest.jpg",
+    image: "IMG_gall/rest.jpg",
     description: "Une recherche de calme et d'équilibre dans les nuances."
   },
   {
     title: "Live Well",
     category: "portrait",
     categoryLabel: "Portrait",
-    image: "img/my_art_g/live_well.png",
+    image: "IMG_gall/live_well.png",
     description: "Une étude de présence et d'expression."
   },
   {
     title: "Free",
     category: "nature",
     categoryLabel: "Nature & formes",
-    image: "img/my_art_g/hair1.jpg",
+    image: "IMG_gall/hair1.jpg",
     description: "Des formes organiques inspirées par la nature."
   },
   {
     title: "Lines of life",
     category: "abstrait",
     categoryLabel: "Abstrait",
-    image: "img/my_art_g/waves2.jpg",
+    image: "IMG_gall/waves2.jpg",
     description: "Des fragments réunis dans une composition nouvelle."
   },
   {
     title: "Last glance",
     category: "portrait",
     categoryLabel: "Portrait",
-    image: "img/my_art_g/hair3.jpg",
+    image: "IMG_gall/hair3.jpg",
     description: "Une exploration du regard et de l'identité."
   }
 ];
